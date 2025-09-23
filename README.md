@@ -40,7 +40,7 @@ Busco sempre aprender novas ferramentas, linguagens e boas práticas no desenvol
 
 ## 📫 Contato
 
-- https://www.linkedin.com/public-profile/settings?mpVersion=9.31.1344&mpName=voyager-ios
+https://www.linkedin.com/in/reinaldo-soares-b99072a4?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
 - E-mail: reinaldo.alfa@outlook.com  
 
 ---
