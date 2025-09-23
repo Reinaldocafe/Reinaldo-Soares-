@@ -40,7 +40,7 @@ Busco sempre aprender novas ferramentas, linguagens e boas práticas no desenvol
 
 ## 📫 Contato
 
-- [LinkedIn](https://www.linkedin.com/in/reinaldosouza)  
+- https://www.linkedin.com/public-profile/settings?mpVersion=9.31.1344&mpName=voyager-ios
 - E-mail: reinaldo.alfa@outlook.com  
 
 ---
